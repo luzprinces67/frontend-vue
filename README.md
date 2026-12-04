@@ -9,3 +9,10 @@ Instalación: ejecutar npm install para recrear las dependencias localmente.
 Ejecución: ejecutar npm run dev. Por defecto Vite sirve en http://localhost:5173 y consume la API en http://127.0.0.1:8000.
 
 Importante: no versionar .env, node_modules, claves, tokens ni datos sensibles.
+
+## Ejecución local
+
+1. Instalar dependencias: `npm install`
+2. Iniciar el servidor de desarrollo: `npm run dev`
+
+El backend de Django debe estar en ejecución en http://127.0.0.1:8000
